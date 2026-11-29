@@ -1,0 +1,4 @@
+- path: "run.runner.train.torch_compile.enabled"
+  value: false
+- path: "run.efficiency_assessment.enabled"
+  value: false
