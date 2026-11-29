@@ -69,6 +69,10 @@ mkdir -p pretrained_models
 # Copy your pretrained model files into this folder, for example:
 # cp /path/to/your/model.pth pretrained_models/
 ```
+通过网盘分享的文件：Models
+链接: https://pan.baidu.com/s/1_zc_mPv6SZfd4dD-_E0MDw?pwd=Wwww 提取码: Wwww
+
+
 
 ### Step 7: Train the Model
 
